@@ -1,0 +1,23 @@
+body {
+   background: url("https://tse1.mm.bing.net/th/id/OIP.emt59ZZSeKHH7NVF8RNEngHaFS?r=0&rs=1&pid=ImgDetMain&o=7&rm=3") no-repeat center;
+   background-size: cover;
+}
+
+
+
+
+
+
+
+
+
+div {
+    width: 1000px;
+    height: 200px;
+    background-color: darkgreen;
+    margin: 180px;
+    padding: 90px;
+    border: 10px solid black;
+   
+    
+}
